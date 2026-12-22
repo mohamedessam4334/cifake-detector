@@ -1,0 +1,16 @@
+experiment,setting,value
+E2,ResNet-18 lr=1e-5,0.8004
+E2,ResNet-18 lr=1e-4,0.8859
+E2,ResNet-18 lr=1e-3,0.9062
+E4,ResNet-18 32px,0.9062
+E4,ResNet-18 64px,0.9215
+E3,CNN (paper) 10% data (test acc),0.8843
+E3,CNN (paper) 25% data (test acc),0.9210
+E3,CNN (paper) 50% data (test acc),0.9270
+E3,CNN (paper) 100% data (test acc),0.9391
+E3,ResNet-18 10% data (test acc),0.8942
+E3,ResNet-18 25% data (test acc),0.9204
+E3,ResNet-18 50% data (test acc),0.9354
+E3,ResNet-18 100% data (test acc),0.9443
+E1,"CNN test acc, mean over 3 seeds",0.9405
+E1,"CNN test acc, std over 3 seeds",0.0026
